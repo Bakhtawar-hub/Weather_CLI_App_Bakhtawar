@@ -1,0 +1,44 @@
+{
+    "coord": {
+        "lon": 68.5358,
+        "lat": 25.123
+    },
+    "weather": [
+        {
+            "id": 803,
+            "main": "Clouds",
+            "description": "broken clouds",
+            "icon": "04d"
+        }
+    ],
+    "base": "stations",
+    "main": {
+        "temp": 33.03,
+        "feels_like": 31.77,
+        "temp_min": 33.03,
+        "temp_max": 33.03,
+        "pressure": 1012,
+        "humidity": 28,
+        "sea_level": 1012,
+        "grnd_level": 1010
+    },
+    "visibility": 10000,
+    "wind": {
+        "speed": 1.41,
+        "deg": 120,
+        "gust": 2.14
+    },
+    "clouds": {
+        "all": 56
+    },
+    "dt": 1762064012,
+    "sys": {
+        "country": "PK",
+        "sunrise": 1762047234,
+        "sunset": 1762087490
+    },
+    "timezone": 18000,
+    "id": 1163952,
+    "name": "Tando Muhammad Khan",
+    "cod": 200
+}
